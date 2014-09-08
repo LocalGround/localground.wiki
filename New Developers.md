@@ -8,4 +8,4 @@ To get up and running right away without having to install the many dependencies
 3. Clone the Git Repository on your local machine: 
 `git clone https://github.com/LocalGround/localground.git`
 4. At the command line, navigate to your Local Ground directory, and type `vagrant up`
-5. Wait about 45 minutes for the shell script to configure your virtual instance.
+5. Wait about 45 minutes for the [shell script](https://github.com/LocalGround/localground/blob/master/deploy_tools/bootstrap.sh) to configure your virtual instance.
