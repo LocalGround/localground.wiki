@@ -5,3 +5,7 @@ To get up and running right away without having to install the many dependencies
 
 1. [Download VirtualBox](https://www.virtualbox.org/wiki/Downloads) for your operating system. 
 2. [Download Vagrant](https://www.vagrantup.com/) for your operating system.
+3. Clone the Git Repository on your local machine: 
+`git clone https://github.com/LocalGround/localground.git`
+4. At the command line, navigate to your Local Ground directory, and type `vagrant up`
+5. Wait about 45 minutes for the shell script to configure your virtual instance.
