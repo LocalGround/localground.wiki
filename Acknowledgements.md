@@ -1,11 +1,13 @@
 ## Contributors
 ### Current developers / designers:
 * Sarah Van Wart
-* Christy McCain
+* Zack MacHardy
 * Tapan Parikh
 
 ### Past developers / designers:
 * Joyce Tsai
+* Anna Keune
+* Christy McCain
 
 ### Other contributors and local partners: 
 A special thanks to the following people, who helped us develop our system by contributing ideas, and time to the project:
