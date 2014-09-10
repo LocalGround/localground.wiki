@@ -15,9 +15,11 @@ To get up and running right away without having to install the many dependencies
 
 ## Other Useful Information
 * To ssh into your machine using Vagrant, just type "vagrant ssh" at the command line in your localground root folder.
-* If you ssh to your VM instance, all of the source code is located here: /localground.
+* If you ssh to your VM instance, all of the source code is located here: `/localground`.
 * The password for the vagrant user on your VM is also "vagrant"
-* If you delete a file in /localground, it will also be deleted on your local machine, as the folder is shared.
+* If you delete a file in `/localground`, it will also be deleted on your local machine, as the folder is shared.
 * If you edit python files on your local machine, make sure you restart apache in your VM to see the changes take effect:
    * vagrant ssh
    * sudo service apache2 restart
+* To pause your vagrant VM, type: `vagrant suspend`
+* To reload dependencies / changes to either the Vagrantfile or to the /deploy_tools/bootstrap.sh file, type: `vagrant reload --provision`
