@@ -14,6 +14,7 @@ To get up and running right away without having to install the many dependencies
 7. Now, open your web browser to http://localground:7777. Vagrant has been configured to forward all requests to the :7777 port to Apache on your Virtual Server that you just created. You should see a functioning instance of Local Ground operating in your web browser.
 
 ## Other Useful Information
+* You should rarely have to ssh into your VM (other than to restart apache), and can edit files in your local machine using a text editor of your choice.
 * To ssh into your machine using Vagrant, just type "vagrant ssh" at the command line in your localground root folder.
 * If you ssh to your VM instance, all of the source code is located here: `/localground`.
 * The password for the vagrant user on your VM is also "vagrant"
