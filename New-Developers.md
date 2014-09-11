@@ -9,8 +9,8 @@ To get up and running right away without having to install the many dependencies
 `git clone https://github.com/LocalGround/localground.git`
 4. Navigate to your Local Ground directory, and type `vagrant up`
 5. Wait about 45 minutes for Vagrant to configure your new virtual machine instance (using [this shell script](https://github.com/LocalGround/localground/blob/master/deploy_tools/bootstrap.sh)).
-6. Now, open your web browser to http://localhost:7777. Vagrant has been configured to forward all requests to the :7777 port to Apache on your Virtual Server that you just created. You should see a functioning instance of Local Ground operating in your web browser.
-7. Register for an account here: http://localhost:7777/accounts/register/
+6. Now, open your web browser to [http://localhost:7777](http://localhost:7777). Vagrant has been configured to forward all requests to the :7777 port to Apache on your Virtual Server that you just created. You should see a functioning instance of Local Ground operating in your web browser.
+7. Register for a local account here: [http://localhost:7777/accounts/register/](http://localhost:7777/accounts/register/).
 
 ## Other Useful Information
 * You should rarely have to ssh into your VM (other than to restart apache), and can edit files in your local machine using a text editor of your choice.
