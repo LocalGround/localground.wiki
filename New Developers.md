@@ -14,8 +14,8 @@ To get up and running right away without having to install the many dependencies
 7. Register for a local account here: [http://localhost:7777/accounts/register/](http://localhost:7777/accounts/register/).
 
 ## Other Useful Information
-* You should rarely have to ssh into your VM (other than to restart apache), and can edit files in your local machine using a text editor of your choice.
-* If you edit python files on your local machine, make sure you restart apache in your VM to see the changes take effect in your web browser:
+* You should rarely have to ssh into your VM (other than to restart apache), and can edit files on your local machine using a text editor of your choice.
+* If you edit python files on your local machine, make sure you restart your VM instance of apache to see the changes take effect in your web browser:
    * vagrant ssh
    * sudo service apache2 restart
 * The password for the vagrant user on your VM is also "vagrant"
