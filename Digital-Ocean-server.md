@@ -1,0 +1,1 @@
+This will document everything about the digital ocean setup.
