@@ -4,14 +4,22 @@ This page will help you install and configure Vagrant on your local machine for 
 To get up and running right away without having to install the many dependencies needed to get Local Ground to run, you have the option of creating a Virtual Machine with all of the dependencies defined and configured. Follow these steps:
 
 1. [Download VirtualBox](https://www.virtualbox.org/wiki/Downloads) for your operating system. 
-2. [Download Vagrant](https://www.vagrantup.com/) for your operating system.
-3. At the command line, clone the Git Repository on your local machine:
+* [Download Vagrant](https://www.vagrantup.com/) for your operating system.
+* At the command line, clone the Git Repository on your local machine:
 
     `git clone https://github.com/LocalGround/localground.git`
-4. Navigate to your Local Ground directory at the command line, and type `vagrant up`
-5. Wait about 45 minutes for Vagrant to configure your new virtual machine instance (using [this shell script](https://github.com/LocalGround/localground/blob/master/deploy_tools/bootstrap.sh)).
-6. Now, open your web browser to [http://localhost:7777](http://localhost:7777). Vagrant has been configured to forward all requests to the :7777 port to Apache on your Virtual Server that you just created. You should see a functioning instance of Local Ground operating in your web browser.
-7. Register for a local account here: [http://localhost:7777/accounts/register/](http://localhost:7777/accounts/register/).
+* Checkout the **redesign** branch (other branches will soon be deprecated, but master has not yet been updated).
+* Navigate to your Local Ground directory at the command line, and type `vagrant up`
+* Wait about 45 minutes for Vagrant to configure your new virtual machine instance (using [this shell script](https://github.com/LocalGround/localground/blob/master/deploy_tools/bootstrap.sh)).
+* Now, open your web browser to [http://localhost:7777](http://localhost:7777). Vagrant has been configured to forward all requests to the :7777 port to Apache on your Virtual Server that you just created. You should see a functioning instance of Local Ground operating in your web browser.
+* In the /localground/apps/settings_local.py file, add a valid SendGrid API key (required for you to register an account).
+* Restart apache (see commands below), and then open your web browser and register for a local account here: [http://localhost:7777/accounts/register/](http://localhost:7777/accounts/register/).: 
+```
+shell
+vagrant ssh
+sudo service apache2 restart
+exit
+``` 
 
 ## Other Useful Information
 * You should rarely have to ssh into your VM (other than to restart apache), and can edit files on your local machine using a text editor of your choice.
