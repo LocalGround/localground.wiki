@@ -10,7 +10,7 @@ To get up and running right away without having to install the many dependencies
     `git clone https://github.com/LocalGround/localground.git`
 * Checkout the **redesign** branch (other branches will soon be deprecated, but master has not yet been updated).
 * Navigate to your Local Ground directory at the command line, and type `vagrant up`
-* Wait about 45 minutes for Vagrant to configure your new virtual machine instance (using [this shell script](https://github.com/LocalGround/localground/blob/master/deploy_tools/setup.sh)).
+* Wait about 45 minutes for Vagrant to configure your new virtual machine instance (which relies on [this shell script](https://github.com/LocalGround/localground/blob/master/deploy_tools/setup.sh)).
 * Now, open your web browser to [http://localhost:7777](http://localhost:7777). Vagrant has been configured to forward all requests to the :7777 port to Apache on your Virtual Server that you just created. You should see a functioning instance of Local Ground operating in your web browser.
 * In the /localground/apps/settings_local.py file, add a valid SendGrid API key (required for you to create new accounts on your local *Local Ground* instance).
 * Restart apache (see commands below), and then open your web browser and register for a local account here: [http://localhost:7777/accounts/register/](http://localhost:7777/accounts/register/)
