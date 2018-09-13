@@ -13,7 +13,7 @@ To get up and running right away without having to install the many dependencies
 1. Wait about 45 minutes for Vagrant to configure your new virtual machine instance (which relies on [this shell script](https://github.com/LocalGround/localground/blob/master/deploy_tools/setup.sh)).
 1. Now, open your web browser to [http://localhost:7777](http://localhost:7777). Vagrant has been configured to forward all requests to the :7777 port to Apache on your Virtual Server that you just created. You should see a functioning instance of Local Ground operating in your web browser.
 1. In the /localground/apps/settings_local.py file, add a valid SendGrid API key and Mapbox API Key (required for you to create new accounts on your local *Local Ground* instance).
-1. ssh to your vagrant box, and add a shortcut to start Django to your .bashrc file
+1. Create a command line shortcut to conveniently start the vagrant server as follows:
 ```shell
 $ vagrant ssh
 $ echo "alias dj='bash -c \"python /localground/apps/manage.py runserver 0.0.0.0:8000\"'" >> .bashrc
@@ -25,7 +25,7 @@ $ dj
 ``` 
 
 ## Other Useful Information
-* Every time you want to run the server locally, you will have to ssh to your vagrant box and run the "dj" command:
+* Every time you want to run the server locally, you will have to ssh to your vagrant box and run the "dj" command. You must keep it running as long as you want the server to run:
 ```
 $ vagrant ssh
 $ dj
