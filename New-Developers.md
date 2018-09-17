@@ -8,10 +8,9 @@ To get up and running right away without having to install the many dependencies
 1. At the command line, clone the Git Repository on your local machine:
 
     `git clone https://github.com/LocalGround/localground.git`
-1. Checkout the **redesign** branch (other branches will soon be deprecated, but master has not yet been updated).
+1. Make sure you are on the **master** branch.
 1. Navigate to your Local Ground directory at the command line, and type `vagrant up`
 1. Wait about 45 minutes for Vagrant to configure your new virtual machine instance (which relies on [this shell script](https://github.com/LocalGround/localground/blob/master/deploy_tools/setup.sh)).
-1. Now, open your web browser to [http://localhost:7777](http://localhost:7777). Vagrant has been configured to forward all requests to the :7777 port to Apache on your Virtual Server that you just created. You should see a functioning instance of Local Ground operating in your web browser.
 1. Register your third-party accounts. Local Ground relies on AWS, MapBox, and Sendgrid. After that, edit the following keys (or create environment variables) to the /localground/apps/settings_local.py file:
 ```python
 SENDGRID_API_KEY = 'YOUR_SENDGRID_KEY'
@@ -20,7 +19,6 @@ AWS_ACCESS_KEY_ID = 'AWS_ACCESS_KEY_ID'
 AWS_SECRET_ACCESS_KEY = 'AWS_SECRET_ACCESS_KEY'
 AWS_STORAGE_BUCKET_NAME = 'YOUR_BUCKET_NAME'
 ```
-
 1. Create a command line shortcut to conveniently start the vagrant server as follows:
 ```shell
 $ vagrant ssh
@@ -31,6 +29,7 @@ $ source .bashrc
 ```shell
 $ dj
 ``` 
+1. Now, open your web browser to [http://localhost:7777](http://localhost:7777). Vagrant has been configured to forward all requests to the :7777 port to the Virtual Server that you just created. You should see a functioning instance of Local Ground operating in your web browser.
 
 ## Other Useful Information
 * Every time you want to run the server locally, you will have to ssh to your vagrant box and run the "dj" command. You must keep it running as long as you want the server to run:
