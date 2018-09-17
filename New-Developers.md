@@ -19,17 +19,17 @@ AWS_ACCESS_KEY_ID = 'AWS_ACCESS_KEY_ID'
 AWS_SECRET_ACCESS_KEY = 'AWS_SECRET_ACCESS_KEY'
 AWS_STORAGE_BUCKET_NAME = 'YOUR_BUCKET_NAME'
 ```
-1. Create a command line shortcut to conveniently start the vagrant server as follows:
+8. Create a command line shortcut to conveniently start the vagrant server as follows:
 ```shell
 $ vagrant ssh
 $ echo "alias dj='bash -c \"python /localground/apps/manage.py runserver 0.0.0.0:8000\"'" >> .bashrc
 $ source .bashrc
 ```
-1. start the server:
+9. start the server:
 ```shell
 $ dj
 ``` 
-1. Now, open your web browser to [http://localhost:7777](http://localhost:7777). Vagrant has been configured to forward all requests to the :7777 port to the Virtual Server that you just created. You should see a functioning instance of Local Ground operating in your web browser.
+10. Now, open your web browser to [http://localhost:7777](http://localhost:7777). Vagrant has been configured to forward all requests to the :7777 port to the Virtual Server that you just created. You should see a functioning instance of Local Ground operating in your web browser.
 
 ## Other Useful Information
 * Every time you want to run the server locally, you will have to ssh to your vagrant box and run the "dj" command. You must keep it running as long as you want the server to run:
