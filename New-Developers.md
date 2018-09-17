@@ -10,7 +10,7 @@ To get up and running right away without having to install the many dependencies
     `git clone https://github.com/LocalGround/localground.git`
 1. Make sure you are on the **master** branch.
 1. Navigate to your Local Ground directory at the command line, and type `vagrant up`
-1. Wait about 45 minutes for Vagrant to configure your new virtual machine instance (which relies on [this shell script](https://github.com/LocalGround/localground/blob/master/deploy_tools/setup.sh)).
+1. Wait about 45 minutes for Vagrant to configure your new virtual machine instance.
 1. Register your third-party accounts. Local Ground relies on AWS, MapBox, and Sendgrid. After that, edit the following keys (or create environment variables) to the /localground/apps/settings_local.py file:
 ```python
 SENDGRID_API_KEY = 'YOUR_SENDGRID_KEY'
